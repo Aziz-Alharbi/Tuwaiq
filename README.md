@@ -24,7 +24,7 @@ Start with [Java basics](day_2), [day 18](demo_day_18) or the [events exercise](
 ## Assessments and authentication
 
 - [Java assessment](https://github.com/Aziz-Alharbi/25-Exam)
-- [JSON Web Token exercise](https://github.com/Aziz-Alharbi/JWT-explaination-exercise)
+- [JSON Web Token exercise](https://github.com/Aziz-Alharbi/jwt-explanation-exercise)
 - [Account management API](https://github.com/Aziz-Alharbi/Project3)
 
 ## Applications
@@ -32,5 +32,5 @@ Start with [Java basics](day_2), [day 18](demo_day_18) or the [events exercise](
 - [Blog System](https://github.com/Aziz-Alharbi/Blog-System)
 - [E commerce website](https://github.com/Aziz-Alharbi/E-commerce-website)
 - [TutorBridge](https://github.com/Aziz-Alharbi/Capstone2)
-- [Physical therapy API](https://github.com/Aziz-Alharbi/Campstone-3)
+- [Physical therapy API](https://github.com/Aziz-Alharbi/physical-therapy-api)
 - [Motor](https://github.com/Aziz-Alharbi/Motor)
